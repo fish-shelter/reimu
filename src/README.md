@@ -21,7 +21,7 @@ Windows_NT的实现是相当后期的内容，是我相当不重视的内容，�
 
 # L2 logic
 
-这一层存放一些逻辑上的东西，比如如何启动游戏。正如{doc}`README.md <../README.md>`所说，特别是在GNU/Linux下，我们将用不同的方式来启动游戏。
+这一层存放一些逻辑上的东西，比如如何启动游戏。正如[README.md](../README.md)所说，特别是在GNU/Linux下，我们将用不同的方式来启动游戏。
 
 # L3 render
 
