@@ -1,7 +1,7 @@
 #include <unistd.h>
 
-#include "process.h"
-#include "core/error/GNU_Linux/unix_error.h"
+#include "core/process/process.h"
+#include "core/error/unix_error.h"
 
 inline pid_t Fork()
 {
