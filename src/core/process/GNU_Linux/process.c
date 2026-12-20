@@ -1,6 +1,6 @@
 #include <unistd.h>
 
-#include "process.c"
+#include "process.h"
 #include "core/error/GNU_Linux/unix_error.h"
 
 inline pid_t Fork()
