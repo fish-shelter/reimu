@@ -4,7 +4,7 @@
 
 #include "core/error/unix_error.h"
 
-inline void Unix_Error(char *msg)
+void Unix_Error(const char *msg)
 {
-    fprintf(stderr, "%s: %s", msg, strerror(errno));
+    fprintf(stderr, "%s: %s\n", msg, strerror(errno));
 }

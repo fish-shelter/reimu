@@ -3,7 +3,7 @@
 #include "core/process/process.h"
 #include "core/error/unix_error.h"
 
-inline pid_t Fork()
+pid_t Fork(void)
 {
     pid_t pid;
 
@@ -11,7 +11,7 @@ inline pid_t Fork()
         Unix_Error("fork error");
     return pid;
 }
-inline int Execve(const char *filename, char *const argv[], char *const envp[])
+int Execve(const char *filename, char *const argv[], char *const envp[])
 {
     execve(filename, argv, envp);
     Unix_Error("execve error");
